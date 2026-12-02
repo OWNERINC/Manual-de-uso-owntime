@@ -1,3 +1,10 @@
+const ORIENTACAO_VIDA_SILVESTRE = {
+  id:    'vida-silvestre',
+  icon:  'bird',
+  title: 'Área de Vida Silvestre',
+  body:  '<ul class="bs-steps"><li>Este espaço é habitat de animais silvestres.</li><li><strong>Mantenha seu pet na guia</strong> e evite se aproximar dos animais silvestres.</li><li><strong>Respeite e proteja a fauna local.</strong></li></ul><p class="bs-notice">Leis federais nº 9.605/1998 e nº 5.197/1967.</p>'
+};
+
 const COMMON = {
 
   sugestoes: {
@@ -53,7 +60,8 @@ const COMMON = {
       title:    'Hospedagem com Pet',
       subtitle: '',
       body:     '<ul class="bs-steps"><li>Seu pet é parte da família e muito bem-vindo! Para garantir o conforto de todos, conheça as regras e taxas da nossa política pet.</li></ul><p class="bs-model-tag" style="margin-top:1.25rem">Taxas e Facilidades</p><ul class="bs-steps"><li><strong>Valor da Diária:</strong> A hospedagem do seu pet tem o custo de R$ 85,00 por dia (por animal), com o pagamento realizado diretamente no seu check-out.</li><li><strong>Kit Pet Incluso:</strong> Este valor contempla o empréstimo de caminha e cobertor, além de 1 tapete higiênico e 2 saquinhos de limpeza.</li></ul><p class="bs-model-tag" style="margin-top:1.25rem">Preservação e Enxoval</p><ul class="bs-steps"><li><strong>Uso Exclusivo:</strong> Solicitamos que utilize exclusivamente os itens fornecidos no Kit Pet para o uso do seu animal.</li><li><strong>Enxoval da Casa:</strong> É expressamente proibido utilizar as toalhas de banho, panos de prato ou toalhas de piso da casa para limpar ou secar o pet e o chão.</li><li><strong>Em Caso de Acidentes:</strong> Se ocorrer qualquer imprevisto com sujeira ou resíduos na unidade, entre em contato imediatamente com a recepção para receber o auxílio adequado.</li></ul><p class="bs-model-tag" style="margin-top:1.25rem">Regras de Convivência</p><ul class="bs-steps"><li><strong>Áreas Comuns:</strong> Mantenha seu pet sempre com guia ou coleira ao circular pelas áreas de convivência. O proprietário é integralmente responsável pela higiene e coleta imediata dos resíduos do animal.</li><li><strong>Club House:</strong> O acesso de animais de estimação às áreas compartilhadas do Club House não é permitido.</li><li><strong>Restaurante:</strong> Por normas rígidas da Vigilância Sanitária, é estritamente proibida a entrada e permanência de pets nas dependências do restaurante.</li><li><strong>Harmonia da Estadia:</strong> Certifique-se de manter o pet sob controle para garantir o conforto, o silêncio e o bem-estar de todos os hóspedes e proprietários.</li></ul><div class="bs-notice" style="background:rgba(255,255,255,0.09);border-left-color:rgba(255,255,255,0.18)"><strong>Serviços e Praticidade</strong><ul><li><strong>Parceiros Externos:</strong> Caso precise de serviços especiais como banho, hotelzinho ou pet walker, nosso time de anfitriões está à disposição para fornecer contatos de parceiros locais de confiança desde já.</li></ul></div><a href="https://wa.me/555434210620" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;gap:0.5rem;margin-top:1.25rem;padding:0.85rem 1rem;background:var(--color-accent);color:#fff;border-radius:8px;text-decoration:none;font-family:var(--font-body);font-size:0.85rem;font-weight:500;letter-spacing:0.02em;-webkit-tap-highlight-color:transparent"><i data-lucide="message-circle"></i> Falar com a Recepção</a>'
-    }
+    },
+    ORIENTACAO_VIDA_SILVESTRE,
   ],
 
   facilities: [
@@ -280,6 +288,7 @@ const COMMON = {
   clubeOrientacoes: [
     { id: 'acesso-convidados', icon: 'user-plus', title: 'Acesso de Convidados',
       body: '<ul class="bs-steps"><li>Hóspedes podem receber convidados para utilização das áreas comuns do Club House, mediante autorização prévia da recepção.</li></ul><p class="bs-model-tag" style="margin-top:1.25rem">Como autorizar</p><ul class="bs-steps"><li>Informe à recepção o nome dos convidados antes da chegada.</li></ul><p class="bs-model-tag" style="margin-top:1.25rem">Importante</p><ul class="bs-steps"><li>As condições de acesso, valores, limite diário de visitantes e regras para crianças podem ser consultados na recepção.</li></ul><a href="https://wa.me/555434210620" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;gap:0.5rem;margin-top:1.25rem;padding:0.85rem 1rem;background:var(--color-accent);color:#fff;border-radius:8px;text-decoration:none;font-family:var(--font-body);font-size:0.85rem;font-weight:500;letter-spacing:0.02em;-webkit-tap-highlight-color:transparent"><i data-lucide="message-circle"></i> Falar com a Recepção</a>' },
+    ORIENTACAO_VIDA_SILVESTRE,
   ],
 
   clube: [

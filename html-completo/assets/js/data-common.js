@@ -3,7 +3,7 @@ const ORIENTACAO_VIDA_SILVESTRE = {
   icon:  'bird',
   title: 'Área de Vida Silvestre',
   body:  `<ul class="bs-steps">
-    <li>As áreas verdes do Own Time Home Club abrigam animais silvestres. Durante a sua estadia, alguns cuidados ajudam a preservar esse habitat.</li>
+    <li>As áreas verdes do Owntime Home Club Gramado abrigam animais silvestres. Durante a sua estadia, alguns cuidados ajudam a preservar esse habitat.</li>
     <li><strong>Ao avistar um animal silvestre,</strong> observe à distância e deixe que ele siga seu caminho. Não tente tocá-lo nem ofereça alimentos.</li>
     <li><strong>Ao passear com seu pet,</strong> mantenha-o sempre na guia nas áreas onde a circulação de pets é permitida. Evite que ele se aproxime dos animais silvestres.</li>
     <li>Agradecemos por ajudar a proteger a fauna local.</li>

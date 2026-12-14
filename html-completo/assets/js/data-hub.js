@@ -45,7 +45,7 @@ const HUB = {
       section: 'Gastronomia',
       items: [
         { title: 'Café da Manhã',     hours: '7h às 11h' },
-        { title: 'Restaurante',       hours: 'Almoço 12h às 15h · Jantar 19h às 22h30' },
+        { title: 'Restaurante',       hours: 'Almoço 12h às 16h · Jantar 19h às 23h' },
         { title: 'Bar & Coffee Shop', hours: '11h às 22h30' },
       ]
     },
